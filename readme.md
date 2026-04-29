@@ -109,7 +109,7 @@ To determine if the improvement is statistically significant:
 - Perform hypothesis testing using p-values
 - Segment analysis (device type, new vs returning users)
 - Extend to multi-variant testing
-- Automate pipeline for repeated experiments
+- Automate the process for repeated experiments
 
 ---
 
